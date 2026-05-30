@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+/* 1. Define the animation */
+
+
+@layer {
+
+  body {
+    @apply w-screen h-screen overflow-hidden;
+  }
+}
+
+@theme {
+  --animate-scan: scan 2s linear infinite;
+  @keyframes scan {
+    from {
+      top: 0%;
+    }
+    to {
+      top: 100%;
+    }
+  }
+}
